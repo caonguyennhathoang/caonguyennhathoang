@@ -4,7 +4,7 @@ I'm interested in **embedded systems** and **software development**.
 
 I build hardware and software projects under **Shadrowsily**, from electronic circuits and embedded systems to apps for Windows, Android and Raspberry Pi.
 
-## Selected projects
+## Projects
 
 | Project | What it does |
 | --- | --- |
@@ -16,12 +16,12 @@ I build hardware and software projects under **Shadrowsily**, from electronic ci
 
 ## Skills & Technologies
 
-- **Embedded systems** · Arduino Uno (ATmega328P), Raspberry Pi 5, GPIO, SPI
-- **Hardware interfaces** · Keypads, character LCDs, TFT displays
-- **Digital design** · Verilog, Spartan-3E FPGA, Xilinx ISE, testbenches
-- **Circuit simulation** · Proteus, Wokwi
-- **Programming** · Arduino C++, Python, JavaScript, TypeScript, Java, C#
-- **Web** · HTML, CSS, React, Node.js
-- **Desktop and mobile** · Tkinter, WinForms, WebView2, Android WebView
-- **Games** · Godot, GDScript, Roblox, Luau
-- **Systems and tools** · Linux, systemd, SSH, Git, GitHub
+- **Embedded programming** · Arduino Uno with Arduino C++, Raspberry Pi 5 with Python, GPIO control and SPI communication.
+- **Hardware interfacing** · Keypad input, character LCDs and SPI TFT displays.
+- **Digital logic design** · Verilog modules, testbenches and simulation with Xilinx ISE for Spartan-3E FPGA.
+- **Circuit simulation** · Proteus and Wokwi.
+- **Desktop and Android development** · Python/Tkinter, C#/WinForms/WebView2 and Java/Android WebView.
+- **Web development** · HTML, CSS, JavaScript, TypeScript, React and Node.js.
+- **Game development** · Godot/GDScript and Roblox/Luau.
+- **Linux administration** · Raspberry Pi setup, systemd services and remote access over SSH.
+- **Version control** · Git and GitHub.
