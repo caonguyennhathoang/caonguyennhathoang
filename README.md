@@ -2,7 +2,7 @@
 
 I'm interested in **embedded systems** and **software development**.
 
-I build apps and tools under **Shadrowsily**, working across Windows, Android and Raspberry Pi.
+I study electronics and work on both hardware and software, from circuits and embedded systems to apps for Windows, Android and Raspberry Pi, under **Shadrowsily**.
 
 ## Selected projects
 
