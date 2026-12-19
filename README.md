@@ -14,14 +14,9 @@ I build hardware and software projects under **Shadrowsily**, from electronic ci
 | [Capri Anthem](https://github.com/caonguyennhathoang/capri-anthem) | A self-hosted Discord music bot with shared playlists, listening XP and profile rewards. |
 | [Capri Dashboard](https://github.com/caonguyennhathoang/capri-dashboard) | A Raspberry Pi dashboard for system monitoring, files, Wi-Fi, services and display controls. |
 
-## Skills & Technologies
+## Technologies I work with
 
-- **Embedded systems** · Arduino Uno (ATmega328P), Raspberry Pi 5, GPIO, SPI
-- **Hardware interfaces** · Keypads, character LCDs, TFT displays
-- **Digital design** · Verilog, Spartan-3E FPGA, Xilinx ISE, testbenches
-- **Circuit simulation** · Proteus, Wokwi
-- **Programming** · Arduino C++, Python, JavaScript, TypeScript, Java, C#
-- **Web** · HTML, CSS, React, Node.js
-- **Desktop and mobile** · Tkinter, WinForms, WebView2, Android WebView
-- **Games** · Godot, GDScript, Roblox, Luau
-- **Systems and tools** · Linux, systemd, SSH, Git, GitHub
+- **Languages** · Python, JavaScript, TypeScript, Java and C#
+- **Apps and web** · Node.js, Electron, Tkinter, Android WebView and Windows WebView2
+- **Systems and tools** · Raspberry Pi, Linux, Git and SSH
+- **Game projects** · Godot, GDScript and Roblox Luau
