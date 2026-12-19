@@ -2,7 +2,7 @@
 
 I build apps and tools under **Shadrowsily**, working across Windows, Android and Raspberry Pi.
 
-My projects focus on everyday tasks: reviewing chess games, sharing files between devices, converting documents and running services on my own hardware.
+I'm especially interested in local-first apps, cross-device experiences and self-hosted systems.
 
 ## Selected projects
 
