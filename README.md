@@ -2,7 +2,7 @@
 
 I build apps and tools under **Shadrowsily**, working across Windows, Android and Raspberry Pi.
 
-I'm especially interested in local-first apps, cross-device experiences and self-hosted systems.
+I enjoy building useful software with clean interfaces and attention to detail.
 
 ## Selected projects
 
