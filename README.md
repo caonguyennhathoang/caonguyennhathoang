@@ -16,6 +16,10 @@ I build hardware and software projects under **Shadrowsily**, from electronic ci
 
 ## Skills & Technologies
 
+- **Embedded systems** · Arduino Uno (ATmega328P), Raspberry Pi 5, Arduino C++, GPIO and SPI.
+- **Hardware interfacing and simulation** · Keypads, character LCDs, TFT displays, Proteus and Wokwi.
+- **Digital design** · Verilog, Spartan-3E FPGA, Xilinx ISE and testbench simulation.
+
 - **Desktop and mobile apps** · Python with Tkinter, Java for Android, and C# with WinForms and WebView2. Shess also uses Android WebView.
 - **Web interfaces and services** · HTML, CSS, JavaScript and Node.js. My football schedule prototype uses TypeScript and React.
 - **Self-hosting** · Raspberry Pi, Linux and systemd for Capri services, with SSH for remote access.
