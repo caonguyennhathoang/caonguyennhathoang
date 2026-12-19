@@ -1,5 +1,7 @@
 # Hi, I'm Hoang 👋
 
+I'm interested in **embedded systems** and **software development**.
+
 I build **Shess**, **Shend** and **Shadrovert** under **Shadrowsily**, alongside tools and services for Raspberry Pi.
 
 ## Selected projects
