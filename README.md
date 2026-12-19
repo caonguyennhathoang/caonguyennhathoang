@@ -14,11 +14,12 @@ My projects focus on everyday tasks: reviewing chess games, sharing files betwee
 | [Capri Anthem](https://github.com/caonguyennhathoang/capri-anthem) | A self-hosted Discord music bot with shared playlists, listening XP and profile rewards. |
 | [Capri Dashboard](https://github.com/caonguyennhathoang/capri-dashboard) | A Raspberry Pi dashboard for system monitoring, files, Wi-Fi, services and display controls. |
 
-## Technologies I work with
+## Technologies used in my projects
 
-- **Languages** · Python, JavaScript, TypeScript, Java and C#
-- **Apps and web** · Node.js, Electron, Tkinter, Android WebView and Windows WebView2
-- **Systems and tools** · Raspberry Pi, Linux, Git and SSH
-- **Game projects** · Godot, GDScript and Roblox Luau
+- **Desktop and mobile apps** · Python with Tkinter, Java for Android, and C# with WinForms and WebView2. Shess also uses Android WebView.
+- **Web interfaces and services** · HTML, CSS, JavaScript and Node.js. My football schedule prototype uses TypeScript and React.
+- **Self-hosting** · Raspberry Pi, Linux and systemd for Capri services, with SSH for remote access.
+- **Game prototypes** · Godot with GDScript, and Roblox with Luau.
+- **Version control** · Git and GitHub for source history and project repositories.
 
 I'm currently improving the usability, documentation and reliability of my projects as I develop them.
