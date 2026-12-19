@@ -21,5 +21,3 @@ I build apps and tools under **Shadrowsily**, working across Windows, Android an
 - **Self-hosting** · Raspberry Pi, Linux and systemd for Capri services, with SSH for remote access.
 - **Game prototypes** · Godot with GDScript, and Roblox with Luau.
 - **Version control** · Git and GitHub for source history and project repositories.
-
-I'm currently improving the usability, documentation and reliability of my projects as I develop them.
