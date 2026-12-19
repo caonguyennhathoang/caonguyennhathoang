@@ -1,8 +1,6 @@
 # Hi, I'm Hoang 👋
 
-I build apps and tools under **Shadrowsily**, working across Windows, Android and Raspberry Pi.
-
-I enjoy building useful software with clean interfaces and attention to detail.
+I build **Shess**, **Shend** and **Shadrovert** under **Shadrowsily**, alongside tools and services for Raspberry Pi.
 
 ## Selected projects
 
