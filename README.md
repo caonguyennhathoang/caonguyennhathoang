@@ -2,7 +2,7 @@
 
 I'm interested in **embedded systems** and **software development**.
 
-I build **Shess**, **Shend** and **Shadrovert** under **Shadrowsily**, alongside tools and services for Raspberry Pi.
+I build apps and tools under **Shadrowsily**, working across Windows, Android and Raspberry Pi.
 
 ## Selected projects
 
