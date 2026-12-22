@@ -4,9 +4,7 @@ I'm interested in **embedded systems** and **software development**.
 
 I build hardware and software projects under **Shadrowsily**, from electronic circuits and embedded systems to apps for Windows, Android and Raspberry Pi.
 
-> **[Visit my portfolio ↗](https://shadrowsily.cv/)**
->
-> Project details and my background in electronics and software.
+My portfolio is at [shadrowsily.cv](https://shadrowsily.cv/).
 
 ## Selected projects
 
