@@ -10,6 +10,7 @@ My portfolio is at [shadrowsily.cv](https://shadrowsily.cv/).
 
 | Project | What it does |
 | --- | --- |
+| [Pick & Place Robot](https://github.com/caonguyennhathoang/pick-and-place-edge-ai) | Pick-and-place robot prototype that locates three types of objects with a Raspberry Pi 4B and controls the servos with an ESP32-S3. |
 | [Shess](https://github.com/caonguyennhathoang/shess) | Chess game review with local Stockfish analysis, replay and progress statistics for Windows and Android. |
 | [Shend](https://github.com/caonguyennhathoang/shend) | File sharing, local chat and phone camera transfers between Windows and Android over a local network. |
 | [Shadrovert](https://github.com/caonguyennhathoang/shadrowsily-document-converter) | Convert Word documents, PDFs and images locally, directly from the Windows 11 right-click menu. |
