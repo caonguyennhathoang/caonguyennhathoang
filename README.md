@@ -4,6 +4,8 @@ I'm interested in **embedded systems** and **software development**.
 
 I build hardware and software projects under **Shadrowsily**, from electronic circuits and embedded systems to apps for Windows, Android and Raspberry Pi.
 
+**Portfolio** · [shadrowsily.cv](https://shadrowsily.cv/)
+
 ## Selected projects
 
 | Project | What it does |
@@ -16,7 +18,10 @@ I build hardware and software projects under **Shadrowsily**, from electronic ci
 
 ## Technologies I work with
 
-- **Languages** · Python, JavaScript, TypeScript, Java and C#
+- **Languages** · Python, JavaScript, TypeScript, Java, C#, Embedded C, SQL and shell scripting
 - **Apps and web** · Node.js, Electron, Tkinter, Android WebView and Windows WebView2
-- **Systems and tools** · Raspberry Pi, Linux, Git and SSH
-- **Game projects** · Godot, GDScript and Roblox Luau
+- **Electronics and digital design** · PIC microcontrollers, Verilog HDL, FPGA design with Xilinx ISE and ISim, circuit simulation with NI Multisim and Proteus, CMOS analysis in Cadence Virtuoso, and signal processing in MATLAB
+- **Systems and tools** · Raspberry Pi, Embedded Linux and BusyBox, systemd, SSH, SQLite and Git
+- **Game development and server administration** · Godot and GDScript, Roblox Luau, and Minecraft servers
+
+[Full skills list on my portfolio](https://shadrowsily.cv/#skills)
