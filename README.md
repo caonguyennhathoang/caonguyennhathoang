@@ -21,8 +21,8 @@ My portfolio is at [shadrowsily.cv](https://shadrowsily.cv/).
 
 - **Languages** · Python, JavaScript, TypeScript, Java, C#, Embedded C, SQL and shell scripting
 - **Apps and web** · Node.js, Electron, Tkinter, Android WebView and Windows WebView2
-- **Electronics and digital design** · PIC microcontrollers, Verilog HDL, FPGA design with Xilinx ISE and ISim, circuit simulation with NI Multisim and Proteus, CMOS analysis in Cadence Virtuoso, and signal processing in MATLAB
-- **Systems and tools** · Raspberry Pi, Embedded Linux and BusyBox, systemd, SSH, SQLite and Git
+- **Electronics and digital design** · PIC microcontrollers, FPGA design with Xilinx ISE and ISim, circuit simulation with NI Multisim and Proteus, CMOS analysis in Cadence Virtuoso, and signal processing in MATLAB
+- **Systems and tools** · Raspberry Pi, systemd, SSH, SQLite and Git
 - **Game development and server administration** · Godot and GDScript, Roblox Luau, and Minecraft servers
 
 [Full skills list on my portfolio](https://shadrowsily.cv/#skills)
